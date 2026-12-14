@@ -7,15 +7,14 @@ const data = {
     "bylines": {
         "By": {
             "name": "Samantha Camire",
-            "email": "catchar@iu.edu",
-            "twitter": "catcharron",
+            "email": "scamire@iu.edu",
             "pfp": "https://pbs.twimg.com/profile_images/1499562155896619014/CUD2EvuV_400x400.jpg",
             "bio": "Cate has worked at the IDS since 2019 as a reporter and designer."
         },
         "Photos by": {
             "name": "Elizabeth Schuth",
-            "email": "izzymyszak@iu.edu",
-            "twitter": "izzymyszak"
+            "email": "ekschuth@iu.edu",
+            "bio": ""
         },
         "Design and development by": {
             "name": "Owen Hamer",
