@@ -8,13 +8,13 @@ const data = {
         "By": {
             "name": "Samantha Camire",
             "email": "scamire@iu.edu",
-            "pfp": "https://pbs.twimg.com/profile_images/1499562155896619014/CUD2EvuV_400x400.jpg",
+            "pfp": "https://s3.amazonaws.com/snwceomedia/ids/6986f8d5-e089-4c19-a7b5-7e1118b2c2d7.original.jpg",
             "bio": "Samantha has worked for the IDS since Fall 2023 and currently serves as a general assignment editor."
         },
         "Photos by": {
             "name": "Elizabeth Schuth",
             "email": "ekschuth@iu.edu",
-            "pfp": "https://pbs.twimg.com/profile_images/1499562155896619014/CUD2EvuV_400x400.jpg",
+            "pfp": "https://s3.amazonaws.com/snwceomedia/ids/71ec988d-fad1-4417-847b-15090b88fcb5.original.png",
             "bio": "Elizabeth is a GA editor, news writer and photographer at the IDS since 2025."
         },
         "Design and development by": {
