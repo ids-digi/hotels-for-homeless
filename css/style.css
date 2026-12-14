@@ -109,6 +109,26 @@ media queries helper
     width: 100%;
 }
 
+.story .section-break {
+    text-align: center;
+    color: black;
+    font-size: 24px;
+    letter-spacing: 6px;
+    margin: 35px 0;
+}
+
+.reassurance {
+    text-align: center;
+    color: #80634b;
+    margin: 40px 0;
+}
+
+.reassurance p {
+    font-size: 28px;
+    font-style: italic;
+    margin: 10px 0;
+}
+
 /* MEDIA QUERIES FROM SMALLEST TO LARGEST = MOBILE FIRST */
 /* use these for responsive design — you can set different styles based on how wide the screen is */
 /* Extra small devices (portrait phones, less than 576px)
