@@ -15,7 +15,7 @@ const data = {
             "name": "Elizabeth Schuth",
             "email": "ekschuth@iu.edu",
             "pfp": "https://s3.amazonaws.com/snwceomedia/ids/71ec988d-fad1-4417-847b-15090b88fcb5.original.png",
-            "bio": "Elizabeth is a GA editor, news writer and photographer at the IDS since 2025."
+            "bio": "Elizabeth has been a GA editor, news writer and photographer at the IDS since 2025."
         },
         "Design and development by": {
             "name": "Owen Hamer",
