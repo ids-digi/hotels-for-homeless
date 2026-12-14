@@ -22,11 +22,6 @@ const data = {
             "email": "ohamer@iu.edu",
             "pfp": "https://s3.amazonaws.com/snwceomedia/ids/0f4f8fe6-a721-4b0f-87ca-47e697ebe1ac.original.png",
             "bio": "Owen has worked at the IDS since 2026 as a designer."
-        },
-        "Graphics by": {
-            "name": "Vivek Rao",
-            "email": "vivrao@iu.edu",
-            "twitter": "vivrao"
         }
     }
 }
