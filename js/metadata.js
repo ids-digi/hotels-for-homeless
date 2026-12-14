@@ -14,7 +14,8 @@ const data = {
         "Photos by": {
             "name": "Elizabeth Schuth",
             "email": "ekschuth@iu.edu",
-            "bio": ""
+            "pfp": "",
+            "bio": "bio"
         },
         "Design and development by": {
             "name": "Owen Hamer",

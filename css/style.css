@@ -63,8 +63,8 @@ h3 {
 }
 
 .dropcap:first-letter {
-  /* change the font/style of the dropcap if you wish to use them */
-
+    font-family: 'Playfair Display', serif;
+    color: #80634b;
 }
 
 /* 
@@ -127,6 +127,15 @@ media queries helper
     font-size: 28px;
     font-style: italic;
     margin: 10px 0;
+}
+
+p.credit {
+    font-size: 12px;
+    color: #666;
+}
+
+main > .credit {
+    padding-right: 16px;
 }
 
 /* MEDIA QUERIES FROM SMALLEST TO LARGEST = MOBILE FIRST */
