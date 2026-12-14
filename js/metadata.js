@@ -2,20 +2,20 @@ const data = {
     "url": "hotels-for-homeless",
     "slug": "Hotels for Homeless",
     "headline": "She used to be homeless. Now, she’s a lifeline for Bloomington families",
-    "title": "She used to be homeless. Now, she’s a lifeline for Bloomington families",
-    "pub_date": "{insert your date in metadata.json}",
+    "title": "Hotels for Homeless",
+    "pub_date": "December 14, 2026",
     "bylines": {
         "By": {
             "name": "Samantha Camire",
             "email": "scamire@iu.edu",
             "pfp": "https://pbs.twimg.com/profile_images/1499562155896619014/CUD2EvuV_400x400.jpg",
-            "bio": "Cate has worked at the IDS since 2019 as a reporter and designer."
+            "bio": "Samantha has worked for the IDS since Fall 2023 and currently serves as a general assignment editor."
         },
         "Photos by": {
             "name": "Elizabeth Schuth",
             "email": "ekschuth@iu.edu",
-            "pfp": "",
-            "bio": "bio"
+            "pfp": "https://pbs.twimg.com/profile_images/1499562155896619014/CUD2EvuV_400x400.jpg",
+            "bio": "Elizabeth is a GA editor, news writer and photographer at the IDS since 2025."
         },
         "Design and development by": {
             "name": "Owen Hamer",
