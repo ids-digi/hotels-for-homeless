@@ -1,28 +1,27 @@
 const data = {
-    "url": "your-url-here",
-    "slug": "Story slug",
-    "headline": "This is the headline",
-    "title": "Buildout Template",
+    "url": "hotels-for-homeless",
+    "slug": "Hotels for Homeless",
+    "headline": "She used to be homeless. Now, she’s a lifeline for Bloomington families",
+    "title": "She used to be homeless. Now, she’s a lifeline for Bloomington families",
     "pub_date": "{insert your date in metadata.json}",
     "bylines": {
         "By": {
-            "name": "Cate Charron",
+            "name": "Samantha Camire",
             "email": "catchar@iu.edu",
             "twitter": "catcharron",
             "pfp": "https://pbs.twimg.com/profile_images/1499562155896619014/CUD2EvuV_400x400.jpg",
             "bio": "Cate has worked at the IDS since 2019 as a reporter and designer."
         },
         "Photos by": {
-            "name": "Izzy Myszak",
+            "name": "Elizabeth Schuth",
             "email": "izzymyszak@iu.edu",
             "twitter": "izzymyszak"
         },
         "Design and development by": {
-            "name": "Carson TerBush",
-            "email": "cterbush@iu.edu",
-            "twitter": "carsonology",
-            "pfp": "https://pbs.twimg.com/profile_images/1477852735278129152/vk-AiTE6_400x400.jpg",
-            "bio": "Carson has worked at the IDS since 2019 as a reporter and designer."
+            "name": "Owen Hamer",
+            "email": "ohamer@iu.edu",
+            "pfp": "https://s3.amazonaws.com/snwceomedia/ids/0f4f8fe6-a721-4b0f-87ca-47e697ebe1ac.original.png",
+            "bio": "Owen has worked at the IDS since 2026 as a designer."
         },
         "Graphics by": {
             "name": "Vivek Rao",
