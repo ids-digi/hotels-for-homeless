@@ -1,5 +1,5 @@
 const data = {
-    "url": "hotels-for-homeless",
+    "url": "hotels-for-homeless-bloomington",
     "slug": "Hotels for Homeless",
     "headline": "She used to be homeless. Now, she’s a lifeline for Bloomington families",
     "title": "Hotels for Homeless",
